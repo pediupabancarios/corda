@@ -1,5 +1,5 @@
 /* Corda — service worker: funciona offline */
-var CACHE = 'corda-v1';
+var CACHE = 'corda-v2';
 var CORE = ['./', './index.html', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', function (e) {
